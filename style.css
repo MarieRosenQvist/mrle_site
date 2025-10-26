@@ -1,0 +1,299 @@
+
+body {
+  font-family: 'Helvetica Neue', sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f0d1ea;
+  color: #333;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/*******''HEADER********/
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background-color: #f9f9f9;
+  border-bottom: 1px solid #ddd;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.logo img {
+  height: 60px;
+  width: auto;
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  color: #b78ac7;
+}
+
+/******BURGERMENU*******/
+.burger {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+  gap: 5px;
+}
+
+.burger div {
+  width: 25px;
+  height: 3px;
+  background-color: #333;
+}
+
+/*********FOOTER ********/
+footer {
+  text-align: center;
+  padding: 20px;
+  background-color: #f9f9f9;
+  margin-top: 40px;
+}
+
+.socials {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 10px;
+}
+
+.socials img {
+  width: 30px;
+  height: 30px;
+}
+
+
+.image-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 15px;
+  padding: 30px;
+  justify-items: center;
+}
+
+.image-gallery img {
+  width: 100%;
+  max-width: 350px;
+  border-radius: 10px;
+  object-fit: cover;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+}
+
+.image-gallery img:hover {
+  transform: scale(1.03);
+}
+
+/********FORSIDE********/
+.forside-billede {
+  width: 400px;
+  height: auto;
+  margin: 20px 0;
+}
+
+.outfit-link {
+  display: inline-block;
+  background-color: #eecdf2;
+  padding: 10px 20px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.forside-billeder {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 15px;
+  justify-items: center;
+}
+
+.forside-billeder img {
+  width: 100%;
+  max-width: 200px;
+  border-radius: 10px;
+}
+
+.center-text {
+  text-align: center;
+  margin-top: 30px;
+}
+
+.center-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+}
+
+.outfit-link {
+  display: inline-block;
+  background-color: #eecdf2;
+  padding: 10px 20px;
+  border-radius: 10px;
+}
+.trendz-section {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  padding: 30px;
+}
+
+.trend-row {
+  display: flex;
+  flex-wrap: wrap; 
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+
+.trend-text {
+  flex: 1 1 250px;
+  max-width: 400px;
+}
+
+.trend-image img {
+  width: 100%;
+  max-width: 300px;
+  border-radius: 10px;
+}
+
+
+
+.intro-text {
+  margin-bottom: 30px;
+  font-size: 1.1em;
+  color: #333;
+  text-align: center;
+  padding: 0 20px;
+}
+
+/**********MOBILSITE*****************/
+@media (max-width: 768px) {
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    gap: 15px;
+    text-align: center;
+  }
+
+  .burger {
+    display: flex;
+  }
+
+  .nav-active {
+    display: flex;
+  }
+
+  .logo img {
+    height: 50px;
+  }
+
+  .forside-billede {
+    width: 80%;
+  }
+}
+.hvemermrle-section {
+  display: flex;
+  flex-wrap: wrap; 
+  justify-content: center; 
+  gap: 30px; 
+  padding: 30px;
+  align-items: flex-start;
+}
+
+.hvem-text {
+  flex: 1 1 250px;
+  max-width: 400px;
+}
+
+.hvem-images {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  flex: 1 1 250px;
+  max-width: 300px;
+}
+
+.hvem-images img {
+  width: 100%;
+  border-radius: 10px;
+  object-fit: cover;
+}
+body {
+  font-family: 'Roboto', sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #fff0f5;
+  color: #333;
+}
+h1, h2, h3 {
+  font-weight: 700;
+}
+.hvemermrle-tekst {
+  font-family: 'Lora', serif; 
+  font-size: 18px; 
+  line-height: 1.8; 
+  padding: 40px; 
+  margin: 40px auto; 
+  max-width: 800px; 
+  color: #333; 
+}
+
+
+.trendz-item {
+  display: grid;
+  grid-template-columns: 1fr 1fr; 
+  gap: 20px;
+  align-items: center;
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 10px;
+}
+
+/* Tekst */
+.trendz-tekst {
+  font-family: 'Lora', serif;
+  font-size: 18px;
+  line-height: 1.8;
+  color: #333;
+  padding: 10px;
+}
+
+/* Billede */
+.trendz-billede img {
+  width: 100%;
+  max-width: 300px;
+  display: block;
+  margin: 0 auto;
+}
+
+/* Responsivt: mobil */
+@media (max-width: 768px) {
+  .trendz-item {
+    grid-template-columns: 1fr; /* tekst over billede på mobil */
+    text-align: center;
+  }
+
+  .trendz-billede img {
+    max-width: 80%;
+    margin: 0 auto 20px auto;
+  }
+}
+
+
+
+
+
+
